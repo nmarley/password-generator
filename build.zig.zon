@@ -1,0 +1,13 @@
+.{
+    .name = .password_generator,
+    .version = "0.0.0",
+    .fingerprint = 0x515a2e5286577dfd,
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "README.md",
+    },
+}
