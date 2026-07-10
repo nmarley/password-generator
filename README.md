@@ -3,6 +3,16 @@
 A CLI tool that generates XKCD-style passphrases (correct horse battery
 staple) by sampling whole words from the EFF large diceware wordlist.
 
+## Note
+
+I started this project to learn Zig. I stopped after reading Andrew
+Kelley's post
+[My Thoughts on the Bun Rust Rewrite](https://andrewkelley.me/post/my-thoughts-bun-rust-rewrite.html).
+The tone put me off. Coming from Zig's creator and the head of the Zig
+Software Foundation, it felt tasteless enough that I no longer wanted
+to invest in the language. I rewrote the same tool in Rust:
+[passphrase-generator](https://github.com/nmarley/passphrase-generator).
+
 ## Features
 
 - Memorable passphrases built from real, common English words
